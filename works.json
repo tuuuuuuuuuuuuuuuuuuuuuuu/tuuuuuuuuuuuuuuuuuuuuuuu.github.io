@@ -1,0 +1,1436 @@
+{
+  "note": "每件作品一筆。category 為 arch（建築）、int（室內）、fur（傢俱）、ind（工業設計）、pho（攝影）或 ske（速寫）。year 決定時間線順序。icon 填黑色正方形圖示的網址；photos 填照片網址清單；留空時顯示暫代圖。 name、city、desc 可寫成 {\"zh\": …, \"en\": …, \"ja\": …}，依網站語言顯示；只寫一種文字也可以：新增時由 Claude 補上其他語言的翻譯。 攝影作品可加 exif（camera、lens、focal、aperture、shutter、iso）與 date，網站會顯示相機參數；多張照片時 shots 依序記錄每張的 date 與 exif，切換照片時參數跟著換。 tags 是分類圖示，分四組：存在（private 私人建築、public 公共建築、paperarc 紙上建築、digital 數位構築）、類型（house 住宅、market 市場、perform 演藝、exhibit 展覽、hotel 旅館、school 學校、sport 運動、bridge 橋樑、install 裝置藝術、park 公園）、構造（rc、steel、timber、brick、stone、paper），這三組用於建築與室內；材質（sus、al、leather、acrylic、wood、paperm、magnet）用於建築、室內、傢俱與工業設計。",
+  "works": [
+    {
+      "id": "w10",
+      "name": {
+        "zh": "土門拳紀念館",
+        "en": "Ken Domon Museum of Photography",
+        "ja": "土門拳記念館"
+      },
+      "city": {
+        "zh": "山形 酒田",
+        "en": "Sakata, Yamagata",
+        "ja": "山形県酒田市"
+      },
+      "category": "pho",
+      "lat": 38.891662,
+      "lon": 139.824062,
+      "year": "2024",
+      "date": "2024-02-28 15:29",
+      "icon": "",
+      "photos": [
+        "assets/12deb98aca7e21e9180d078a29befd12.jpg",
+        "assets/89766f4eac054afe103cfc7b54ee7ab5.jpg",
+        "assets/f6279b23644ccf3c981a93bf332bb16c.jpg"
+      ],
+      "exif": {
+        "camera": "FUJIFILM X-T3",
+        "lens": "XF18-55mmF2.8-4 R LM OIS",
+        "focal": "18mm",
+        "focal35": "27mm",
+        "aperture": "f/4",
+        "shutter": "1/105 s",
+        "iso": "ISO 160",
+        "ev": "−0.3 EV"
+      },
+      "desc": {
+        "zh": "[作品說明：拍攝地點、主題與想法，約兩到三行。]",
+        "en": "[About the photograph: place, subject and idea, two or three lines.]",
+        "ja": "[作品説明：撮影地、主題、考えなど、二、三行。]"
+      },
+      "shots": [
+        {
+          "date": "2024-02-28 15:29",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "18mm",
+            "focal35": "27mm",
+            "aperture": "f/4",
+            "shutter": "1/105 s",
+            "iso": "ISO 160",
+            "ev": "−0.3 EV"
+          }
+        },
+        {
+          "date": "2024-02-28 15:18",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "46.3mm",
+            "focal35": "69mm",
+            "aperture": "f/22",
+            "shutter": "1/2 s",
+            "iso": "ISO 160",
+            "ev": "−2 EV"
+          }
+        },
+        {
+          "date": "2024-02-28 15:38",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "55mm",
+            "focal35": "83mm",
+            "aperture": "f/4",
+            "shutter": "1/80 s",
+            "iso": "ISO 160",
+            "ev": "−1.3 EV"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w14",
+      "name": {
+        "zh": "國立代代木競技場",
+        "en": "Yoyogi National Gymnasium",
+        "ja": "国立代々木競技場"
+      },
+      "city": {
+        "zh": "東京 澀谷",
+        "en": "Shibuya, Tokyo",
+        "ja": "東京都渋谷区"
+      },
+      "category": "pho",
+      "lat": 35.6676,
+      "lon": 139.7002,
+      "year": "2024",
+      "date": "2024-02-26 11:39",
+      "icon": "",
+      "photos": [
+        "assets/e861bc3170f6f0932806847404cba1c3.jpg",
+        "assets/767dc2cabdfb50d0dc645012986f740e.jpg",
+        "assets/405fd0eadab3fd33e6907fcefe5f55f4.jpg",
+        "assets/84fa418bb90b6ec1ccee18e43c5fca0e.jpg",
+        "assets/9e96abcf0e838528f706a35c75f9110b.jpg",
+        "assets/739b47f1ee47a358c907247d7043fe45.jpg",
+        "assets/839e51b054de0d54c1b7266d1ec9f60d.jpg",
+        "assets/1af0a05252bd9847e17dcb8658e38018.jpg"
+      ],
+      "shots": [
+        {
+          "date": "2024-02-26 11:58",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "42.5mm",
+            "focal35": "64mm",
+            "aperture": "f/5.6",
+            "shutter": "1/950 s",
+            "iso": "ISO 160"
+          }
+        },
+        {
+          "date": "2024-02-26 11:56",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "55mm",
+            "focal35": "83mm",
+            "aperture": "f/5.6",
+            "shutter": "1/640 s",
+            "iso": "ISO 160"
+          }
+        },
+        {
+          "date": "2024-02-26 11:56",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "55mm",
+            "focal35": "83mm",
+            "aperture": "f/5.6",
+            "shutter": "1/400 s",
+            "iso": "ISO 160"
+          }
+        },
+        {
+          "date": "2024-02-26 11:59",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "42.5mm",
+            "focal35": "64mm",
+            "aperture": "f/5.6",
+            "shutter": "1/950 s",
+            "iso": "ISO 160"
+          }
+        },
+        {
+          "date": "2024-02-26 11:55",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "18mm",
+            "focal35": "27mm",
+            "aperture": "f/5.6",
+            "shutter": "1/350 s",
+            "iso": "ISO 160"
+          }
+        },
+        {
+          "date": "2024-02-26 11:39",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "55mm",
+            "focal35": "83mm",
+            "aperture": "f/5.6",
+            "shutter": "1/680 s",
+            "iso": "ISO 160"
+          }
+        },
+        {},
+        {}
+      ],
+      "exif": {
+        "camera": "FUJIFILM X-T3",
+        "lens": "XF18-55mmF2.8-4 R LM OIS",
+        "focal": "42.5mm",
+        "focal35": "64mm",
+        "aperture": "f/5.6",
+        "shutter": "1/950 s",
+        "iso": "ISO 160"
+      },
+      "desc": {
+        "zh": "[作品說明：拍攝地點、主題與想法，約兩到三行。]",
+        "en": "[About the photograph: place, subject and idea, two or three lines.]",
+        "ja": "[作品説明：撮影地、主題、考えなど、二、三行。]"
+      }
+    },
+    {
+      "id": "w15",
+      "name": {
+        "zh": "神奈川工科大學 KAIT 廣場",
+        "en": "KAIT Plaza, Kanagawa Institute of Technology",
+        "ja": "神奈川工科大学 KAIT広場"
+      },
+      "city": {
+        "zh": "神奈川 厚木",
+        "en": "Atsugi, Kanagawa",
+        "ja": "神奈川県厚木市"
+      },
+      "category": "pho",
+      "lat": 35.4866,
+      "lon": 139.3433,
+      "year": "2024",
+      "date": "2024-02-26 16:40",
+      "icon": "",
+      "photos": [
+        "assets/4d933629c0a91980df647101d26e8e9f.jpg"
+      ],
+      "shots": [
+        {
+          "date": "2024-02-26 16:40",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "18mm",
+            "focal35": "27mm",
+            "aperture": "f/6.4",
+            "shutter": "1/8 s",
+            "iso": "ISO 160",
+            "ev": "+3 EV"
+          }
+        }
+      ],
+      "exif": {
+        "camera": "FUJIFILM X-T3",
+        "lens": "XF18-55mmF2.8-4 R LM OIS",
+        "focal": "18mm",
+        "focal35": "27mm",
+        "aperture": "f/6.4",
+        "shutter": "1/8 s",
+        "iso": "ISO 160",
+        "ev": "+3 EV"
+      },
+      "desc": {
+        "zh": "[作品說明：拍攝地點、主題與想法，約兩到三行。]",
+        "en": "[About the photograph: place, subject and idea, two or three lines.]",
+        "ja": "[作品説明：撮影地、主題、考えなど、二、三行。]"
+      }
+    },
+    {
+      "id": "w16",
+      "name": {
+        "zh": "酒田市美術館",
+        "en": "Sakata City Museum of Art",
+        "ja": "酒田市美術館"
+      },
+      "city": {
+        "zh": "山形 酒田",
+        "en": "Sakata, Yamagata",
+        "ja": "山形県酒田市"
+      },
+      "category": "pho",
+      "lat": 38.8927,
+      "lon": 139.8162,
+      "year": "2024",
+      "date": "2024-02-28 17:11",
+      "icon": "",
+      "photos": [
+        "assets/8f9112bcdc86ee83e41f8616aa9df8dc.jpg",
+        "assets/9c7ace26bc614ecdf273eb92e9255495.jpg"
+      ],
+      "shots": [
+        {
+          "date": "2024-02-28 17:11",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "55mm",
+            "focal35": "83mm",
+            "aperture": "f/5",
+            "shutter": "1/15 s",
+            "iso": "ISO 160"
+          }
+        },
+        {
+          "date": "2024-02-28 16:03",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "55mm",
+            "focal35": "83mm",
+            "aperture": "f/22",
+            "shutter": "1/2 s",
+            "iso": "ISO 160",
+            "ev": "−1.3 EV"
+          }
+        }
+      ],
+      "exif": {
+        "camera": "FUJIFILM X-T3",
+        "lens": "XF18-55mmF2.8-4 R LM OIS",
+        "focal": "55mm",
+        "focal35": "83mm",
+        "aperture": "f/5",
+        "shutter": "1/15 s",
+        "iso": "ISO 160"
+      },
+      "desc": {
+        "zh": "[作品說明：拍攝地點、主題與想法，約兩到三行。]",
+        "en": "[About the photograph: place, subject and idea, two or three lines.]",
+        "ja": "[作品説明：撮影地、主題、考えなど、二、三行。]"
+      }
+    },
+    {
+      "id": "w17",
+      "name": {
+        "zh": "SHONAI HOTEL SUIDEN TERRASSE",
+        "en": "SHONAI HOTEL SUIDEN TERRASSE",
+        "ja": "SHONAI HOTEL SUIDEN TERRASSE"
+      },
+      "city": {
+        "zh": "山形 鶴岡",
+        "en": "Tsuruoka, Yamagata",
+        "ja": "山形県鶴岡市"
+      },
+      "category": "pho",
+      "lat": 38.7447,
+      "lon": 139.8019,
+      "year": "2024",
+      "date": "2024-02-29 06:07",
+      "icon": "",
+      "photos": [
+        "assets/2c1bbee63425beffb9ccd25eca0abaeb.jpg",
+        "assets/c3a87a8ea55b6961e08946e986358a66.jpg",
+        "assets/f4971ca793f1e3a19cd3a795b65f0f60.jpg"
+      ],
+      "shots": [
+        {
+          "date": "2024-02-29 06:07",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "55mm",
+            "focal35": "83mm",
+            "aperture": "f/4",
+            "shutter": "1/60 s",
+            "iso": "ISO 3200"
+          }
+        },
+        {
+          "date": "2024-02-29 06:06",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "18mm",
+            "focal35": "27mm",
+            "aperture": "f/2.8",
+            "shutter": "1/26 s",
+            "iso": "ISO 640"
+          }
+        },
+        {
+          "date": "2024-02-29 06:03",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "18mm",
+            "focal35": "27mm",
+            "aperture": "f/2.8",
+            "shutter": "1/26 s",
+            "iso": "ISO 2000"
+          }
+        }
+      ],
+      "exif": {
+        "camera": "FUJIFILM X-T3",
+        "lens": "XF18-55mmF2.8-4 R LM OIS",
+        "focal": "55mm",
+        "focal35": "83mm",
+        "aperture": "f/4",
+        "shutter": "1/60 s",
+        "iso": "ISO 3200"
+      },
+      "desc": {
+        "zh": "[作品說明：拍攝地點、主題與想法，約兩到三行。]",
+        "en": "[About the photograph: place, subject and idea, two or three lines.]",
+        "ja": "[作品説明：撮影地、主題、考えなど、二、三行。]"
+      }
+    },
+    {
+      "id": "w18",
+      "name": {
+        "zh": "有樂町",
+        "en": "Yurakucho",
+        "ja": "有楽町"
+      },
+      "city": {
+        "zh": "東京 千代田",
+        "en": "Chiyoda, Tokyo",
+        "ja": "東京都千代田区"
+      },
+      "category": "pho",
+      "lat": 35.675,
+      "lon": 139.763,
+      "year": "2024",
+      "date": "2024-02-23 15:38",
+      "icon": "",
+      "photos": [
+        "assets/adf251ccbbc5402980070809f0fee267.jpg",
+        "assets/65545cf5ee495535ff113a1c1ec66b9a.jpg"
+      ],
+      "shots": [
+        {
+          "date": "2024-02-23 15:38",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "55mm",
+            "focal35": "83mm",
+            "aperture": "f/4",
+            "shutter": "1/80 s",
+            "iso": "ISO 1250",
+            "ev": "−1.3 EV"
+          }
+        },
+        {
+          "date": "2024-02-23 15:33",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "55mm",
+            "focal35": "83mm",
+            "aperture": "f/4",
+            "shutter": "1/80 s",
+            "iso": "ISO 1600",
+            "ev": "−2 EV"
+          }
+        }
+      ],
+      "exif": {
+        "camera": "FUJIFILM X-T3",
+        "lens": "XF18-55mmF2.8-4 R LM OIS",
+        "focal": "55mm",
+        "focal35": "83mm",
+        "aperture": "f/4",
+        "shutter": "1/80 s",
+        "iso": "ISO 1250",
+        "ev": "−1.3 EV"
+      },
+      "desc": {
+        "zh": "[作品說明：拍攝地點、主題與想法，約兩到三行。]",
+        "en": "[About the photograph: place, subject and idea, two or three lines.]",
+        "ja": "[作品説明：撮影地、主題、考えなど、二、三行。]"
+      }
+    },
+    {
+      "id": "nmxnc8mzd",
+      "name": {
+        "zh": "金茂大廈",
+        "en": "Jin Mao Tower",
+        "ja": "金茂タワー"
+      },
+      "city": {
+        "zh": "上海 浦東",
+        "en": "Pudong, Shanghai",
+        "ja": "上海 浦東"
+      },
+      "category": "pho",
+      "lat": 31.2397,
+      "lon": 121.5055,
+      "year": "2024",
+      "date": "2024-07-08 20:16",
+      "icon": "",
+      "photos": [
+        "assets/29744f6c633570499da37068d252c9c6.jpg",
+        "assets/56f3d359c874fccf541daf51901536d2.jpg"
+      ],
+      "shots": [
+        {
+          "date": "2024-07-08 20:16",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "55mm",
+            "focal35": "83mm",
+            "aperture": "f/4",
+            "shutter": "1/80 s",
+            "iso": "ISO 3200",
+            "ev": "−2.3 EV"
+          }
+        },
+        {
+          "date": "2024-07-08 20:17",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "55mm",
+            "focal35": "83mm",
+            "aperture": "f/4",
+            "shutter": "1/80 s",
+            "iso": "ISO 1250",
+            "ev": "−2.3 EV"
+          }
+        }
+      ],
+      "exif": {
+        "camera": "FUJIFILM X-T3",
+        "lens": "XF18-55mmF2.8-4 R LM OIS",
+        "focal": "55mm",
+        "focal35": "83mm",
+        "aperture": "f/4",
+        "shutter": "1/80 s",
+        "iso": "ISO 3200",
+        "ev": "−2.3 EV"
+      },
+      "desc": {
+        "zh": "[作品說明：拍攝地點、主題與想法，約兩到三行。]",
+        "en": "[About the photograph: place, subject and idea, two or three lines.]",
+        "ja": "[作品説明：撮影地、主題、考えなど、二、三行。]"
+      }
+    },
+    {
+      "id": "nmxncj7bt",
+      "name": {
+        "zh": "喜瑪拉雅中心",
+        "en": "Himalayas Center",
+        "ja": "ヒマラヤセンター"
+      },
+      "city": {
+        "zh": "上海 浦東",
+        "en": "Pudong, Shanghai",
+        "ja": "上海 浦東"
+      },
+      "category": "pho",
+      "lat": 31.2102029,
+      "lon": 121.5618965,
+      "year": "2024",
+      "date": "2024-07-04 17:08",
+      "icon": "",
+      "photos": [
+        "assets/c2441e9a0a109f6fd3e36774167a6a49.jpg",
+        "assets/c7630e9b105f3fed9627e8df00eaf03f.jpg",
+        "assets/ecd030ab962e56cb62b48b821c561cba.jpg"
+      ],
+      "shots": [
+        {
+          "date": "2024-07-04 17:08",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "55mm",
+            "focal35": "83mm",
+            "aperture": "f/4",
+            "shutter": "1/80 s",
+            "iso": "ISO 1250",
+            "ev": "−1.3 EV"
+          }
+        },
+        {
+          "date": "2024-07-04 17:12",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "55mm",
+            "focal35": "83mm",
+            "aperture": "f/4",
+            "shutter": "1/80 s",
+            "iso": "ISO 1250",
+            "ev": "−2 EV"
+          }
+        },
+        {
+          "date": "2024-07-04 17:09",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "55mm",
+            "focal35": "83mm",
+            "aperture": "f/4",
+            "shutter": "1/80 s",
+            "iso": "ISO 640",
+            "ev": "−1.3 EV"
+          }
+        }
+      ],
+      "exif": {
+        "camera": "FUJIFILM X-T3",
+        "lens": "XF18-55mmF2.8-4 R LM OIS",
+        "focal": "55mm",
+        "focal35": "83mm",
+        "aperture": "f/4",
+        "shutter": "1/80 s",
+        "iso": "ISO 1250",
+        "ev": "−1.3 EV"
+      },
+      "desc": {
+        "zh": "[作品說明：拍攝地點、主題與想法，約兩到三行。]",
+        "en": "[About the photograph: place, subject and idea, two or three lines.]",
+        "ja": "[作品説明：撮影地、主題、考えなど、二、三行。]"
+      }
+    },
+    {
+      "id": "nmxncwovh",
+      "name": {
+        "zh": "岩手海嘯紀念館",
+        "en": "Iwate Tsunami Memorial Museum",
+        "ja": "東日本大震災津波伝承館"
+      },
+      "city": {
+        "zh": "岩手 陸前高田",
+        "en": "Rikuzentakata, Iwate",
+        "ja": "岩手県陸前高田市"
+      },
+      "category": "pho",
+      "lat": 39.0058,
+      "lon": 141.6316,
+      "year": "2024",
+      "date": "2024-03-01 14:28",
+      "icon": "",
+      "photos": [
+        "assets/7e6c871ede7e1efe70b057b0b1212410.jpg",
+        "assets/2ee6d26756c4baa206aeeb5fdc4e4afd.jpg",
+        "assets/baeddda49465c0f2cb37f32fbd65b243.jpg",
+        "assets/b30bc5b4d739e6d70a7330676be35748.jpg",
+        "assets/3d8c24a5a01e4596966d82dff80c064a.jpg"
+      ],
+      "shots": [
+        {
+          "date": "2024-03-01 14:28",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "18mm",
+            "focal35": "27mm",
+            "aperture": "f/5.6",
+            "shutter": "1/450 s",
+            "iso": "ISO 200",
+            "ev": "+1.3 EV"
+          }
+        },
+        {
+          "date": "2024-03-01 14:31",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "18mm",
+            "focal35": "27mm",
+            "aperture": "f/5.6",
+            "shutter": "1/850 s",
+            "iso": "ISO 200",
+            "ev": "+1.3 EV"
+          }
+        },
+        {
+          "date": "2024-03-01 14:34",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "18mm",
+            "focal35": "27mm",
+            "aperture": "f/5.6",
+            "shutter": "1/1100 s",
+            "iso": "ISO 200",
+            "ev": "+1.3 EV"
+          }
+        },
+        {
+          "date": "2024-03-01 14:52",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "37.4mm",
+            "focal35": "56mm",
+            "aperture": "f/5.6",
+            "shutter": "1/1000 s",
+            "iso": "ISO 200"
+          }
+        },
+        {
+          "date": "2024-03-01 14:44",
+          "exif": {
+            "camera": "FUJIFILM X-T3",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "focal": "18mm",
+            "focal35": "27mm",
+            "aperture": "f/7.1",
+            "shutter": "1/1800 s",
+            "iso": "ISO 200"
+          }
+        }
+      ],
+      "exif": {
+        "camera": "FUJIFILM X-T3",
+        "lens": "XF18-55mmF2.8-4 R LM OIS",
+        "focal": "18mm",
+        "focal35": "27mm",
+        "aperture": "f/5.6",
+        "shutter": "1/450 s",
+        "iso": "ISO 200",
+        "ev": "+1.3 EV"
+      },
+      "desc": {
+        "zh": "第一個內藤廣作品。",
+        "en": "My first Hiroshi Naito building.",
+        "ja": "私にとって初めての内藤廣作品。"
+      }
+    },
+    {
+      "id": "w22",
+      "name": {
+        "zh": "一斤市場，兩斤勘集",
+        "en": "One Jin of Market, Two Jin of Gathering",
+        "ja": "一斤市場、両斤勘集"
+      },
+      "city": {
+        "zh": "台中 黎民新村",
+        "en": "Limin New Village, Taichung",
+        "ja": "台中 黎民新村"
+      },
+      "category": "arch",
+      "lat": 24.15336058050961,
+      "lon": 120.63012962002988,
+      "year": "2024",
+      "date": "2024-05",
+      "icon": "",
+      "photos": [
+        "assets/e022453979393720d411343cb61b176f.jpg",
+        "assets/f8ce1cbc776cb481d5d2a9bb612f795d.jpg",
+        "assets/1959c129e574b9769809c94ffa0d9601.jpg",
+        "assets/92dc32dac392ea3cdb3afaf12b23ae7a.jpg",
+        "assets/e5cdd9f586f72f3cd46f0edc70fd28ac.jpg",
+        "assets/d57b4c4775d3a448935d62a45b999701.jpg",
+        "assets/5ff9143020197d2c257a788054c8d450.jpg",
+        "assets/ae895b1fd0a4deae22ce343fcb5f474c.jpg",
+        "assets/b4249bbfa13ba14d01e97b1233a3e0cd.jpg",
+        "assets/20de142d675e5eed79ea1d33faaee6c4.jpg",
+        "assets/910add9212d927e6815c09d5bfb0ff93.jpg",
+        "assets/2b53d026be2fed5701a42d94f6fad0ad.jpg",
+        "assets/f27eeae22ad7502b3e9f48cfd2d3f29e.jpg",
+        "assets/bbf19eeebaa3b099d63dae41f7abeb9e.jpg",
+        "assets/c5b891b63dd86a4af13f2471684c07c0.jpg"
+      ],
+      "desc": {
+        "zh": "[作品說明：基地、構想與材料，約兩到三行。]",
+        "en": "[Short description: site, idea and materials, two or three lines.]",
+        "ja": "[作品説明：敷地・コンセプト・素材など、二、三行。]"
+      },
+      "tags": [
+        "paperarc",
+        "market",
+        "perform",
+        "hotel",
+        "park",
+        "rc",
+        "steel"
+      ]
+    },
+    {
+      "id": "w21",
+      "name": {
+        "zh": "REBRICK BY BRICK",
+        "en": "REBRICK BY BRICK",
+        "ja": "REBRICK BY BRICK"
+      },
+      "city": {
+        "zh": "台中 逢甲大學",
+        "en": "Feng Chia University, Taichung",
+        "ja": "台中 逢甲大学"
+      },
+      "category": "arch",
+      "lat": 24.17959332518826,
+      "lon": 120.64698403170719,
+      "year": "2024",
+      "date": "2024-12",
+      "icon": "",
+      "photos": [
+        "assets/ad94c8bd38317008d671dc8d9b7306fa.jpg",
+        "assets/f34e76b9e2692553a775fc8f459b3038.jpg",
+        "assets/24f6063b0927f456e3190fb0cec63435.jpg"
+      ],
+      "desc": {
+        "zh": "[作品說明：基地、構想與材料，約兩到三行。]",
+        "en": "[Short description: site, idea and materials, two or three lines.]",
+        "ja": "[作品説明：敷地・コンセプト・素材など、二、三行。]"
+      },
+      "tags": [
+        "digital",
+        "install",
+        "brick"
+      ]
+    },
+    {
+      "id": "nmxnc48rh",
+      "name": {
+        "zh": "香港上海滙豐銀行總行大廈",
+        "en": "HSBC Main Building, Hong Kong",
+        "ja": "香港上海銀行 香港本店ビル"
+      },
+      "city": {
+        "zh": "香港 中環",
+        "en": "Central, Hong Kong",
+        "ja": "香港 中環"
+      },
+      "category": "ske",
+      "lat": 22.2804,
+      "lon": 114.162003,
+      "year": "2025",
+      "date": "2025-10-20 13:27",
+      "icon": "",
+      "photos": [
+        "assets/fe28807301fa2ab5097ee95e54994ad4.jpg"
+      ],
+      "shots": [
+        {
+          "date": "2025-10-20 13:27"
+        }
+      ],
+      "desc": {
+        "zh": "在 Zaha Hadid 設計的 The Henderson 頂樓宴會廳速寫。",
+        "en": "Sketched from the rooftop banquet hall of The Henderson, designed by Zaha Hadid.",
+        "ja": "ザハ・ハディド設計「ザ・ヘンダーソン」最上階のバンケットホールにてスケッチ。"
+      }
+    },
+    {
+      "id": "w20",
+      "name": {
+        "zh": "逢甲夜市再造",
+        "en": "r e b u i l d c o m m e r c i a l c i t y",
+        "ja": "逢甲夜市の再生"
+      },
+      "city": {
+        "zh": "台中 逢甲夜市",
+        "en": "Fengjia Night Market, Taichung",
+        "ja": "台中 逢甲夜市"
+      },
+      "category": "arch",
+      "lat": 24.17941104097118,
+      "lon": 120.64607820546566,
+      "year": "2025",
+      "date": "2025-05",
+      "icon": "",
+      "photos": [
+        "assets/5ce6fa6f7b4da0f7af39e972a508e125.jpg",
+        "assets/1fdb32e9ecb5d6216e2ef8cea49ce253.jpg",
+        "assets/2fef489fb35e61ecdf7441aaa6480381.jpg",
+        "assets/a65c13ace3d7bc641cbaf51c2b2b3d25.jpg",
+        "assets/6cd7f61c76dab79705db2281d3b4ed5a.jpg",
+        "assets/d733a68006f3350e8add83c7d40b60f0.jpg",
+        "assets/ca4b534b0eaecb53628a1965d262ddd4.jpg"
+      ],
+      "desc": {
+        "zh": "[作品說明：基地、構想與材料，約兩到三行。]",
+        "en": "[Short description: site, idea and materials, two or three lines.]",
+        "ja": "[作品説明：敷地・コンセプト・素材など、二、三行。]"
+      },
+      "tags": [
+        "paperarc",
+        "house",
+        "market",
+        "park",
+        "rc",
+        "steel"
+      ]
+    },
+    {
+      "id": "w19",
+      "name": {
+        "zh": "當我們開始面對凋零。",
+        "en": "The Architecture of Withering: A Paper Tectonic Manual.",
+        "ja": "衰えと向き合いはじめるとき。"
+      },
+      "city": {
+        "zh": "台中 逢甲大學",
+        "en": "Feng Chia University, Taichung",
+        "ja": "台中 逢甲大学"
+      },
+      "category": "arch",
+      "lat": 24.17923751389883,
+      "lon": 120.64708702719037,
+      "year": "2026",
+      "icon": "",
+      "photos": [
+        "assets/ba2a7d29a91fcf0decbe8c62c29519db.jpg",
+        "assets/ff148d0a57481e750f30a61fc58b1254.jpg",
+        "assets/fd805faa35fc7a8dc0bdb21b135805d3.jpg",
+        "assets/db8852114cf72bd54282f33566c97bc7.jpg",
+        "assets/6e2d1660698586e58aeaa15d71ebe7ae.jpg",
+        "assets/286a62f4f95fad6ea888ca05a5cb5ccb.jpg",
+        "assets/b73360e39a700d1a6cbe657c88b9bfec.jpg",
+        "assets/1e86b900a71b68834a0e9959a5b3bf79.jpg",
+        "assets/860b4bb42aaf48a8227800ccd27362e5.jpg",
+        "assets/bf71800204b4af9eab1def6592da3b43.jpg",
+        "assets/b30eaac4683384f228c1651bf7efad3e.jpg",
+        "assets/608c90540c9198c679255e25e4d0c4bd.jpg",
+        "assets/b1bea3691fac9fa8bc13dd29f9382019.jpg",
+        "assets/3ff656ba8892e7f895e9f92037293697.jpg",
+        "assets/4ba3b68c79f1041f7dca14950017ea2d.jpg"
+      ],
+      "desc": {
+        "zh": "「紙」對我、對建築人也許是一種非常迷幻的材料。它的柔軟、輕盈、易塑性，幫助我們打造了一切的設計構想，無論是從概念模到了圖紙，還是小時候去隔壁柑仔店要紙箱，在車庫打造的秘密基地，它就像《探險活寶》的老皮，能變為一切想要的東西。哈\n《當我們開始面對凋零》這是一個紙建築構造提案，探索者失去一切後，在資源限制下的建築。而建築作為臨時庇護的角色，在逃離災難後轉換為一種即將逝去、開始凋零、匱乏的紀念性建築。\n靈感來自電影《Herself》——在逃離受迫和的關係後，如何在經濟、資源拮據的狀態下，重建生活與建築。以及坂茂（Shigeru Ban）認為如果建築是為了災後重建或短期展覽而生，那麼它就不該造成環境負擔，並淡然離場。\n最後，透過數位運算與機械手臂製造，試圖思考材料如何透過本身性質被設計、被計算、被製造、被構築、被瓦解。",
+        "en": "To me, and perhaps to all architects, paper is a truly mesmerizing material. Its softness, lightness, and malleability help us give form to all our design concepts. Whether it is moving from conceptual models to blueprints, or recalling childhood memories of begging for cardboard boxes at the local grocery store to build a secret base in the garage, paper is just like Jake the Dog from Adventure Time—it can morph into absolutely anything we desire. Haha.\n\"The Architecture of Withering: A Paper Tectonic Manual\" is a proposal for a paper tectonic system. It explores architecture under severe resource constraints in the wake of losing everything. Initially serving as a temporary shelter after fleeing a disaster, the architecture eventually transforms into a fleeting, withering, and scarce monumental structure.\nThe inspiration stems from the film Herself—which explores how to rebuild one's life and home in a state of economic and resource scarcity after escaping an abusive relationship. It is also deeply influenced by the philosophy of Shigeru Ban: if architecture is created for post-disaster reconstruction or short-term exhibitions, it should not leave an environmental burden, but rather, gracefully fade away.\nUltimately, through digital computation and robotic fabrication, this project seeks to rethink how a material—driven by its inherent physical properties—can be designed, calculated, fabricated, constructed, and eventually, disintegrated.",
+        "ja": "「紙」は、私にとって、そして建築に携わる人にとって、とても不思議な素材なのかもしれない。柔らかく、軽く、形を変えやすい紙は、コンセプト模型から図面まで、あらゆる設計の構想を形にしてくれる。子どもの頃、近所の駄菓子屋で段ボールをもらい、ガレージに秘密基地をつくったように、紙は『アドベンチャー・タイム』のジェイクのように、望むものなら何にでも姿を変える。笑\n『衰えと向き合いはじめるとき』は、紙による建築構法の提案である。すべてを失ったあと、限られた資源のなかで生まれる建築を探る。災害から逃れた人の一時的な避難所として始まった建築は、やがて消えゆき、衰えはじめ、乏しさを抱えた記念碑的な建築へと変わっていく。\n着想は映画『Herself』から得た。抑圧的な関係から逃れたあと、経済的にも資源的にも苦しい状況のなかで、どのように生活と住まいを立て直すのか。そして、災害後の復興や短期の展示のための建築であれば、環境に負担を残さず、静かに去るべきだという坂茂の考え方にも深く影響を受けている。\n最後に、デジタル演算とロボットアームによる製作を通して、素材がその性質によっていかに設計され、計算され、製作され、構築され、そして崩れていくのかを考える。"
+      },
+      "date": "2026-05",
+      "tags": [
+        "digital",
+        "perform",
+        "install",
+        "stone",
+        "paper"
+      ]
+    },
+    {
+      "id": "nmxnk9nep",
+      "name": {
+        "zh": "自宅 角 浴架",
+        "en": "Corner Bath Rack, Home",
+        "ja": "自宅 コーナーバスラック"
+      },
+      "city": {
+        "zh": "南投 桃米",
+        "en": "Taomi, Nantou",
+        "ja": "南投 桃米"
+      },
+      "category": "fur",
+      "lat": 23.9427042,
+      "lon": 120.9265271,
+      "year": "2026",
+      "date": "2026-11",
+      "icon": "",
+      "photos": [
+        "assets/fa4c27a87cb3aacb37f405117b10c222.jpg",
+        "assets/95d1625ffe23077a56bcbe0ed08e25c9.jpg",
+        "assets/9f4b46b1b26d39629042191a35265d1a.jpg",
+        "assets/9349bd162ebf4cd4fbb15910411c5b5c.jpg"
+      ],
+      "exif": {
+        "aperture": "f/5",
+        "camera": "FUJIFILM X-T5",
+        "ev": "−0.7 EV",
+        "focal": "18mm",
+        "focal35": "27mm",
+        "iso": "ISO 400",
+        "lens": "SIGMA 18-50mm F2.8 DC DN | Contemporary 021",
+        "shutter": "1/26 s"
+      },
+      "desc": {
+        "zh": "塗宅軒室 角 浴架\n材質：SUS408 不鏽鋼、包膠防水釹磁鐵",
+        "en": "Corner bath rack for the Tu residence\nMaterials: SUS408 stainless steel, rubber-coated waterproof neodymium magnets",
+        "ja": "塗宅軒室 コーナーバスラック\n素材：SUS408ステンレス、ゴム被覆防水ネオジム磁石"
+      },
+      "shots": [
+        {
+          "date": "2026-11-18 08:18",
+          "exif": {
+            "aperture": "f/5",
+            "camera": "FUJIFILM X-T5",
+            "ev": "−0.7 EV",
+            "focal": "18mm",
+            "focal35": "27mm",
+            "iso": "ISO 400",
+            "lens": "SIGMA 18-50mm F2.8 DC DN | Contemporary 021",
+            "shutter": "1/26 s"
+          }
+        },
+        {
+          "date": "2026-11-18 08:18",
+          "exif": {
+            "aperture": "f/5",
+            "camera": "FUJIFILM X-T5",
+            "ev": "−0.7 EV",
+            "focal": "50mm",
+            "focal35": "75mm",
+            "iso": "ISO 1250",
+            "lens": "SIGMA 18-50mm F2.8 DC DN | Contemporary 021",
+            "shutter": "1/75 s"
+          }
+        },
+        {
+          "date": "2026-11-18 08:18",
+          "exif": {
+            "aperture": "f/5",
+            "camera": "FUJIFILM X-T5",
+            "ev": "−0.7 EV",
+            "focal": "24.9mm",
+            "focal35": "37mm",
+            "iso": "ISO 500",
+            "lens": "SIGMA 18-50mm F2.8 DC DN | Contemporary 021",
+            "shutter": "1/38 s"
+          }
+        },
+        {
+          "date": "2026-11-18 00:11",
+          "exif": {
+            "aperture": "f/5",
+            "camera": "FUJIFILM X-T5",
+            "focal": "25.4mm",
+            "focal35": "38mm",
+            "iso": "ISO 400",
+            "lens": "SIGMA 18-50mm F2.8 DC DN | Contemporary 021",
+            "shutter": "1/38 s"
+          }
+        }
+      ],
+      "tags": [
+        "sus",
+        "magnet"
+      ]
+    },
+    {
+      "id": "nmxofu2k6",
+      "name": {
+        "zh": "臺北表演藝術中心",
+        "en": "Taipei Performing Arts Center",
+        "ja": "台北パフォーミングアーツセンター"
+      },
+      "city": {
+        "zh": "台北 士林",
+        "en": "Shilin, Taipei",
+        "ja": "台北 士林"
+      },
+      "category": "pho",
+      "lat": 25.0850803,
+      "lon": 121.5244656,
+      "year": "2026",
+      "date": "2026-08-17 10:30",
+      "icon": "",
+      "photos": [
+        "assets/6b9d60486f882f40c4000c607df56c8d.jpg",
+        "assets/f7c51204cdb62e60ef66585412049b71.jpg"
+      ],
+      "exif": {
+        "aperture": "f/2.8",
+        "camera": "FUJIFILM X-T5",
+        "ev": "+0.3 EV",
+        "focal": "18mm",
+        "focal35": "27mm",
+        "iso": "ISO 125",
+        "lens": "SIGMA 18-50mm F2.8 DC DN | Contemporary 021",
+        "shutter": "1/950 s"
+      },
+      "desc": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "shots": [
+        {
+          "date": "2026-08-17 10:30",
+          "exif": {
+            "aperture": "f/2.8",
+            "camera": "FUJIFILM X-T5",
+            "ev": "+0.3 EV",
+            "focal": "18mm",
+            "focal35": "27mm",
+            "iso": "ISO 125",
+            "lens": "SIGMA 18-50mm F2.8 DC DN | Contemporary 021",
+            "shutter": "1/950 s"
+          }
+        },
+        {
+          "date": "2026-08-17 10:30",
+          "exif": {
+            "aperture": "f/2.8",
+            "camera": "FUJIFILM X-T5",
+            "ev": "+0.3 EV",
+            "focal": "18mm",
+            "focal35": "27mm",
+            "iso": "ISO 125",
+            "lens": "SIGMA 18-50mm F2.8 DC DN | Contemporary 021",
+            "shutter": "1/1300 s"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nmxog5ms5",
+      "name": {
+        "zh": "淡江大橋",
+        "en": "Danjiang Bridge",
+        "ja": "淡江大橋"
+      },
+      "city": {
+        "zh": "新北 淡水",
+        "en": "Tamsui, New Taipei",
+        "ja": "新北 淡水"
+      },
+      "category": "pho",
+      "lat": 25.1718825,
+      "lon": 121.4169231,
+      "year": "2026",
+      "date": "2026-06-06 18:55",
+      "icon": "",
+      "photos": [
+        "assets/21c5f5fc1f1c74ac4163978e4d53de02.jpg"
+      ],
+      "exif": {
+        "aperture": "f/25",
+        "camera": "FUJIFILM X-T30",
+        "ev": "−0.3 EV",
+        "focal": "25.4mm",
+        "focal35": "38mm",
+        "iso": "ISO 51200",
+        "lens": "18-300mm F/3.5-6.3 DiIII-A VC VXD B061X",
+        "shutter": "1/8 s"
+      },
+      "desc": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "shots": [
+        {
+          "date": "2026-06-06 18:55",
+          "exif": {
+            "aperture": "f/25",
+            "camera": "FUJIFILM X-T30",
+            "ev": "−0.3 EV",
+            "focal": "25.4mm",
+            "focal35": "38mm",
+            "iso": "ISO 51200",
+            "lens": "18-300mm F/3.5-6.3 DiIII-A VC VXD B061X",
+            "shutter": "1/8 s"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nmxogaiec",
+      "name": {
+        "zh": "Bakehouse 麵包店（中環蘇豪店）",
+        "en": "Bakehouse (Staunton Street, SoHo)",
+        "ja": "Bakehouse（中環・ソーホー店）"
+      },
+      "city": {
+        "zh": "香港 中環",
+        "en": "Central, Hong Kong",
+        "ja": "香港 中環"
+      },
+      "category": "ske",
+      "lat": 22.281772,
+      "lon": 114.153122,
+      "year": "2025",
+      "date": "2025-10-19 17:42",
+      "icon": "",
+      "photos": [
+        "assets/49eb0d788f12aa0468ce01c49f4d4614.jpg"
+      ],
+      "desc": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "shots": [
+        {
+          "date": "2025-10-19 17:42"
+        }
+      ]
+    },
+    {
+      "id": "nmxojstd0",
+      "name": {
+        "zh": "大館",
+        "en": "Tai Kwun – Centre for Heritage and Arts",
+        "ja": "大館（タイクン）"
+      },
+      "city": {
+        "zh": "香港 中西區",
+        "en": "Central and Western, Hong Kong",
+        "ja": "香港 中西区"
+      },
+      "category": "ske",
+      "lat": 22.280669,
+      "lon": 114.153978,
+      "year": "2025",
+      "date": "2025-10-19 16:47",
+      "icon": "",
+      "photos": [
+        "assets/d0dcef05219bf004facba7995bad42aa.jpg"
+      ],
+      "desc": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "shots": [
+        {
+          "date": "2025-10-19 16:47"
+        }
+      ]
+    },
+    {
+      "id": "nmxojvywl",
+      "name": {
+        "zh": "輕量多材料智構",
+        "en": "Lightweight Multi-Material Smart Construction",
+        "ja": "軽量マルチマテリアル・スマート構築"
+      },
+      "city": {
+        "zh": "上海",
+        "en": "Shanghai",
+        "ja": "上海"
+      },
+      "category": "arch",
+      "lat": 31.2851073,
+      "lon": 121.5057562,
+      "year": "2025",
+      "date": "2025-07",
+      "icon": "",
+      "photos": [
+        "assets/fbc78056627dbb009dc927c1af13c15d.jpg",
+        "assets/82fed41d584858cb54226afbfad5dd5c.jpg",
+        "assets/93ecba6f1c546ae4fd8d5079f7f9f2cd.jpg",
+        "assets/97135bf379cd9afcfa78ed46864f3b75.jpg",
+        "assets/35c9e3bbf93c8b585f2a69bcb3bb1411.jpg",
+        "assets/d4d431e88aad320dccd9fceb04241404.jpg"
+      ],
+      "desc": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "tags": [
+        "digital",
+        "bridge",
+        "install",
+        "steel",
+        "acrylic"
+      ]
+    },
+    {
+      "id": "nmxokfng9",
+      "name": {
+        "zh": "石卷綜合文化中心",
+        "en": "Ishinomaki Cultural Center (MAKIART TERRACE)",
+        "ja": "石巻市複合文化施設（マルホンまきあーとテラス）"
+      },
+      "city": {
+        "zh": "日本 宮城",
+        "en": "Miyagi, Japan",
+        "ja": "宮城県"
+      },
+      "category": "pho",
+      "lat": 38.4590332,
+      "lon": 141.3059659,
+      "year": "2024",
+      "date": "2024-03-01 11:05",
+      "icon": "",
+      "photos": [
+        "assets/f8ef6d821999bdd2006c789a31ceece8.jpg"
+      ],
+      "exif": {
+        "aperture": "f/22",
+        "camera": "FUJIFILM X-T3",
+        "ev": "−1 EV",
+        "focal": "18mm",
+        "focal35": "27mm",
+        "iso": "ISO 160",
+        "lens": "XF18-55mmF2.8-4 R LM OIS",
+        "shutter": "1/4 s"
+      },
+      "desc": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "shots": [
+        {
+          "date": "2024-03-01 11:05",
+          "exif": {
+            "aperture": "f/22",
+            "camera": "FUJIFILM X-T3",
+            "ev": "−1 EV",
+            "focal": "18mm",
+            "focal35": "27mm",
+            "iso": "ISO 160",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "shutter": "1/4 s"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nmxokoud4",
+      "name": {
+        "zh": "COPAL",
+        "en": "COPAL",
+        "ja": "シェルターインクルーシブプレイス コパル"
+      },
+      "city": {
+        "zh": "日本 山形",
+        "en": "Yamagata, Japan",
+        "ja": "山形県"
+      },
+      "category": "pho",
+      "lat": 38.2105544,
+      "lon": 140.2993409,
+      "year": "2024",
+      "date": "2024-02-28 10:28",
+      "icon": "",
+      "photos": [
+        "assets/8258d2aaad9bbac4fc9a6c9ca473079e.jpg"
+      ],
+      "exif": {
+        "aperture": "f/5.6",
+        "camera": "FUJIFILM X-T3",
+        "ev": "+0.7 EV",
+        "focal": "23.3mm",
+        "focal35": "35mm",
+        "iso": "ISO 160",
+        "lens": "XF18-55mmF2.8-4 R LM OIS",
+        "shutter": "1/320 s"
+      },
+      "desc": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "shots": [
+        {
+          "date": "2024-02-28 10:28",
+          "exif": {
+            "aperture": "f/5.6",
+            "camera": "FUJIFILM X-T3",
+            "ev": "+0.7 EV",
+            "focal": "23.3mm",
+            "focal35": "35mm",
+            "iso": "ISO 160",
+            "lens": "XF18-55mmF2.8-4 R LM OIS",
+            "shutter": "1/320 s"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nmxol00jz",
+      "name": {
+        "zh": "飛機上",
+        "en": "On the Plane",
+        "ja": "機内にて"
+      },
+      "city": {
+        "zh": "飛機",
+        "en": "In flight",
+        "ja": "機内"
+      },
+      "category": "ske",
+      "lat": 28.3186183,
+      "lon": 126.3779587,
+      "year": "2024",
+      "date": "2024-02-22 19:37",
+      "icon": "",
+      "photos": [
+        "assets/8b493f5dcc44b9e4c866bff10e0c6042.jpg"
+      ],
+      "desc": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "shots": [
+        {
+          "date": "2024-02-22 19:37"
+        }
+      ]
+    },
+    {
+      "id": "nmxol8nwt",
+      "name": {
+        "zh": "GRAT 11-12th 名片",
+        "en": "GRAT 11th–12th Business Cards",
+        "ja": "GRAT 第11–12期 名刺"
+      },
+      "city": {
+        "zh": "台北 關渡",
+        "en": "Guandu, Taipei",
+        "ja": "台北 関渡"
+      },
+      "category": "ind",
+      "lat": 25.1361346,
+      "lon": 121.4734999,
+      "year": "2023",
+      "date": "2023-12",
+      "icon": "",
+      "photos": [
+        "assets/a72794dc674e5a7e947a771a2f33d128.jpg"
+      ],
+      "desc": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "tags": [
+        "paperm"
+      ]
+    },
+    {
+      "id": "nmxor3o9u",
+      "name": {
+        "zh": "EARTHQUAKE REINFORCEMENT STRUCTURE DESIGN",
+        "en": "Earthquake Reinforcement Structure Design",
+        "ja": "耐震補強構造デザイン"
+      },
+      "city": {
+        "zh": "上海 同濟大學",
+        "en": "Tongji University, Shanghai",
+        "ja": "上海 同済大学"
+      },
+      "category": "arch",
+      "lat": 31.2849793,
+      "lon": 121.5057521,
+      "year": "2024",
+      "date": "2024-07",
+      "icon": "",
+      "photos": [
+        "assets/3201ff296468abdf2895b1ca38d41b58.jpg",
+        "assets/e6ddc1c62033a4a5524b23b245ba849c.jpg",
+        "assets/ecf423254ffad41301600e316ccb4e49.jpg"
+      ],
+      "desc": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "tags": [
+        "paperarc",
+        "rc"
+      ]
+    }
+  ]
+}

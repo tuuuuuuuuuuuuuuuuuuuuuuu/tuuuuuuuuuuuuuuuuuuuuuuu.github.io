@@ -1,0 +1,53 @@
+{
+  "note": "示意資料：每支影片一筆。src 填影片檔（mp4）的網址；poster 填封面圖網址；link 填 YouTube、Vimeo 等外部網址（沒有影片檔時，按鈕會連到這裡）。kind 是影片類型。title、kind、desc 可寫成 {\"zh\": …, \"en\": …, \"ja\": …}。 highlights 可填想在首頁播放的片段起點（秒），例如 [12, 75, 140]；不填會自動平均挑選。",
+  "videos": [
+    {
+      "id": "wither",
+      "title": {
+        "zh": "當我們開始面對凋零。",
+        "en": "When We Face Withering.",
+        "ja": "衰えと向き合いはじめるとき。"
+      },
+      "kind": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "year": "2026",
+      "duration": "4:27",
+      "ratio": "16 / 9",
+      "src": "assets/afdc2e9b20512f9e986048b0c31f6261.mp4",
+      "poster": "assets/8b440e37b509c891b54f329dadd706f5.jpg",
+      "link": "",
+      "desc": {
+        "zh": "[影片說明：拍攝的作品、內容與參與者，約兩到三行。]",
+        "en": "[About the video: the project, content and people involved, two or three lines.]",
+        "ja": "[動画の説明：作品、内容、参加者など、二、三行。]"
+      }
+    },
+    {
+      "id": "rebrick",
+      "title": {
+        "zh": "REBRICK BY BRICK",
+        "en": "REBRICK BY BRICK",
+        "ja": "REBRICK BY BRICK"
+      },
+      "kind": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "year": "2024",
+      "duration": "3:04",
+      "ratio": "16 / 9",
+      "src": "assets/5cf4cf46a039752e324bcd7433980924.mp4",
+      "poster": "assets/09a0a7498b4c911f325f27b333a10eca.jpg",
+      "link": "",
+      "desc": {
+        "zh": "[影片說明：拍攝的作品、內容與參與者，約兩到三行。]",
+        "en": "[About the video: the project, content and people involved, two or three lines.]",
+        "ja": "[動画の説明：作品、内容、参加者など、二、三行。]"
+      }
+    }
+  ]
+}
